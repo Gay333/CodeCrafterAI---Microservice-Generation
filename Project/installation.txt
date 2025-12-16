@@ -1,0 +1,40 @@
+# CodeCrafter AI - Python Dependencies
+
+# LangGraph & LangChain
+langgraph==0.2.50
+langchain==0.3.7
+langchain-core==0.3.15
+langchain-community==0.3.5
+langchain-google-genai==2.0.5
+
+# Web & UI
+streamlit>=1.28.0
+
+# AI & ML
+google-generativeai>=0.7.0
+scikit-learn==1.2.2
+pandas==1.5.3
+numpy==1.24.4
+
+# Utilities
+python-dotenv==1.0.1
+joblib==1.2.0
+secure-smtplib
+requests>=2.31.0
+pydantic>=2.0.0
+
+# Testing
+pytest==7.4.4
+pytest-cov>=4.1.0
+
+faiss-cpu
+pypdf
+json5
+requests
+langfuse
+arize-phoenix
+openinference-instrumentation
+openinference-instrumentation-langchain
+arize-phoenix[server]
+langsmith
+pymongo
